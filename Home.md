@@ -15,4 +15,4 @@
 
 ### Table of Contents
 - [[Server Setup|Server-Setup]]
-- [[Server Setup|UWSGI-Setup]]
+- [[UWSGI Setup|UWSGI-Setup]]
