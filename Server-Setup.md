@@ -58,3 +58,4 @@ make distclean && sudo ldconfig
 ```
 identify --version
 ```
+Reference: https://askubuntu.com/questions/1042436/how-to-install-delegate-libraries-for-image-magick-7-0-7
