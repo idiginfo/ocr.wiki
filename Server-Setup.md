@@ -8,12 +8,12 @@ sudo apt install python3-setuptools python3-pip virtualenv uwsgi uwsgi-emperor u
 ``` 
 ### Install Tesseract tools.
 ```
-tesseract-ocr libtesseract-dev
+sudo apt install tesseract-ocr libtesseract-dev
 ```
 ### Install ImageMagick 7 (Ubuntu comes with v6). Install required special handling on 18.04 to include all delegates.
 - Development files.
 ```
-sudo apt-get install autoconf automake autopoint autotools-dev build-essential chrpath \
+sudo apt install autoconf automake autopoint autotools-dev build-essential chrpath \
 cm-super-minimal debhelper dh-autoreconf dh-exec dh-strip-nondeterminism doxygen \
 doxygen-latex dpkg-dev fonts-lmodern g++ g++-7 gcc gcc-7 gir1.2-harfbuzz-0.0 graphviz \
 icu-devtools libann0 libasan4 libatomic1 libbz2-dev libc-dev-bin libc6-dev \
@@ -42,7 +42,7 @@ x11proto-xext-dev xorg-sgml-doctools xsltproc xtrans-dev zlib1g-dev
 ```
 - Checkinstall and some other delegate tools.
 ```
-sudo apt-get install checkinstall libwebp-dev libopenjp2-7-dev librsvg2-dev \
+sudo apt install checkinstall libwebp-dev libopenjp2-7-dev librsvg2-dev \
 libde265-dev libheif-dev
 ```
 - Download , compile & install (adjust for version).

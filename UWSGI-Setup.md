@@ -7,9 +7,9 @@ source venv/bin/activate
 ```
 ### Set up ini file for app
 ```
-sudo cp ocr.ini.sample ocr.ini
+cp ocr.ini.sample ocr.ini
 ## Set correct paths, user, group, etc.
-sudo nano ocr.ini
+nano ocr.ini
 sudo mv ocr.ini /etc/uwsgi-emperor/vassals/
 ```
 ### Set up as service
