@@ -1,15 +1,16 @@
-Clone the repository in a directory on your server.
-Rename .env.sample to .env and set environment variables.
-Install required programs (Check your Python version)
-> Install Python tools.
+- Clone the repository in a directory on your server.
+- Rename .env.sample to .env and set environment variables.
+- Install required programs (Check your Python version)
+
+### Install needed tools.
 ```
-sudo apt install python3-setuptools python3-pip
+sudo apt install python3-setuptools python3-pip virtualenv uwsgi uwsgi-emperor uwsgi-plugin-python3 python3-dev
 ``` 
-> Install Tesseract tools.
+### Install Tesseract tools.
 ```
 tesseract-ocr libtesseract-dev
 ```
-> Install ImageMagick 7 (Ubuntu comes with v6). Install required special handling on 18.04 to include all delegates.
+### Install ImageMagick 7 (Ubuntu comes with v6). Install required special handling on 18.04 to include all delegates.
 - Development files.
 ```
 sudo apt-get install autoconf automake autopoint autotools-dev build-essential chrpath \
@@ -58,4 +59,6 @@ make distclean && sudo ldconfig
 ```
 identify --version
 ```
-Reference: https://askubuntu.com/questions/1042436/how-to-install-delegate-libraries-for-image-magick-7-0-7
+References:
+- https://askubuntu.com/questions/1042436/how-to-install-delegate-libraries-for-image-magick-7-0-7
+- https://chriswarrick.com/blog/2016/02/10/deploying-python-web-apps-with-nginx-and-uwsgi-emperor/
